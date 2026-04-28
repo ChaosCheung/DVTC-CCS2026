@@ -1,0 +1,7 @@
+Default run:
+
+./run.sh
+
+Equivalent explicit run:
+
+./run.sh 128 64 14 1000
